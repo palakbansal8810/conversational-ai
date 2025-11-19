@@ -1,0 +1,7 @@
+speechrecognition
+python-dotenv
+groq
+openai
+simpleaudio
+sounddevice
+numpy
